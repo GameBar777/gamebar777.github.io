@@ -53,3 +53,9 @@ h2,.ph h1{font-size:26px;letter-spacing:.14em;margin:0 0 28px;font-weight:700}h2
 .gdl{font-size:14px;margin-top:24px}.gdl a{color:var(--acc);margin-left:1em}
 
 .fnm{margin:24px 0;border:1px solid var(--line);border-radius:8px;padding:16px}.fnm .in{padding:0;max-width:none}.fnm p+p,.fnm .fnl+p{margin-top:8px}
+
+/* 忍者AdMax（PC 728x90）枠。768px未満では非表示 */
+.spb{padding:24px 0;text-align:center}
+.spb .in{min-height:90px;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.spb .mark{font-size:11px;color:var(--mute,#888);letter-spacing:.1em;margin:0 0 6px}
+@media (max-width:767px){.spb{display:none}}
